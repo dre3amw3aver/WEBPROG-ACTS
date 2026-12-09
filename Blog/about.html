@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curator - About</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="blog.css">
+
+    <style>
+    .about-wrapper {
+        max-width: 800px;
+        margin: 40px auto 60px auto;
+        width: 90%;
+        position: absolute;    
+        right: 200px;
+    }
+
+    .about-card {
+        background: rgba(240, 234, 222, 0.93);
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        color: #2a0303;
+        text-align: center;
+        width: 100%;
+    }
+
+    .about-card h2 {
+        font-family: "Cinzel", serif;
+        font-size: 32px;
+        color: #2a0303;
+        margin-bottom: 20px;
+        letter-spacing: 1px;
+    }
+
+    .about-avatar {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 0 auto 25px auto;
+        border: 3px solid #330e0e;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+        display: block;
+    }
+
+    .about-divider {
+        border: none;
+        height: 1px;
+        background: #c8b9ab;
+        margin: 20px auto 25px auto;
+        width: 60%;
+    }
+
+    .about-text {
+        font-size: 17px;
+        line-height: 1.8;
+        color: #3b1e1e;
+        text-align: justify;
+        text-justify: inter-word;
+        margin-bottom: 18px;
+    }
+
+    .about-text:last-of-type {
+        margin-bottom: 0;
+    }
+</style>
+
+</head>
+
+<body class="body-b">
+    <header class="blog-header">
+        <h1 class="logo"> Curator </h1>
+        <div class="profile-icon">
+            <i class="fa-solid fa-user user-icon"></i>
+        </div>
+
+        <nav class="nav-links">
+            <a href="blogsite.html" class="feed-btn"> Feed </a>
+            <a href="#genres" class="genres-btn"> Genres </a>
+            <a href="#create" class="create-btn"> Create </a>
+
+            <div class="search-bar">
+                <p> Search </p> 
+                <i class="fa-solid fa-magnifying-glass"> </i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about-wrapper">
+        <article class="about-card">
+            <h2>About Curator</h2>
+            <img src="https://i.pinimg.com/736x/09/11/fd/0911fdbbe0ba4559d53fe4568fbe0a2e.jpg" alt="Curator Profile Picture" class="about-avatar">
+            <hr class="about-divider">
+            <p class="about-text">
+                <strong>Curator</strong> is a digital sanctuary dedicated to the art of aesthetic preservation, dark romanticism, and thoughtful critique. Built for those who find beauty in vintage textures, gothic typography, and deep intellectual exploration, Curator serves as an online archive for timeless ideas cut through the noise of modern digital space.
+            </p>
+            <p class="about-text">
+                From deep dives into human psychology and architecture to subtle explorations of visual impressionism and typography, every entry is crafted to inspire quiet contemplation. Whether you are seeking artistic inspiration, atmospheric reading, or a quiet corner of the web to share your work, Curator welcomes you to explore the archives.
+            </p>
+        </article>
+    </main>
+
+</body>
+</html>

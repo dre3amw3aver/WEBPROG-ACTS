@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JB's Profile Page</title>
+
+    <style>
+
+        body {background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('https://i.pinimg.com/736x/32/2f/5a/322f5ab0f8fa8c6fd1ea6c77f4b8b62f.jpg');}
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .section {
+            min-height: 100vh;
+            padding: 60px 20px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            box-sizing: border-box;
+        }
+        
+        .first-sec {
+            background-image: url('https://i.pinimg.com/736x/36/8f/02/368f023cb651fde7980b82af90808ab2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 30%;
+            position: relative;
+        }
+
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            text-decoration: none;
+            cursor: pointer;
+            z-index: 10;
+            color: wheat;
+            font-size: 20px;;
+        }
+
+        .second-sec {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://i.pinimg.com/1200x/ff/44/4a/ff444af05fe3f62a30200d6d1c69123e.jpg');
+            background-position: top 20px right 20px, center center;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            /* padding: 25%; */
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 200px;
+            height: 100vh;
+            gap: 100px;
+            color: wheat;
+        }
+
+        .profile-pic {
+            width: 420px;
+            height: 420px;
+            object-fit: cover;
+        }
+
+        .text-content {
+            text-align: right;
+        }
+
+        .third-sec {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://i.pinimg.com/736x/75/c8/56/75c85683f8ddce72bb6416b0805959b8.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 28%;
+            position: relative;
+            color: wheat;
+        }    
+        
+        .third-sec .profile-card-a {
+            position: absolute;
+            top: 18%;
+            right: 800px;
+            left: 100px;
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            box-sizing: border-box;
+            box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            text-align: center;
+            color: wheat;
+        }
+
+        .profile-card-a:hover {
+            transform: scale(1.2); 
+            z-index: 20;
+        }
+
+        .third-sec .profile-card-b {
+            position: absolute;
+            top: 18%;
+            right: 100px;
+            left: 800px;
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            box-sizing: border-box;
+            box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            text-align: center;
+            color: wheat;
+        }
+
+        .profile-card-b:hover {
+            transform: scale(1.2); 
+            z-index: 20;
+        }
+
+        .third-sec .profile-card-c {
+            position: absolute;
+            bottom: 10%;
+            left: 450px;
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            box-sizing: border-box;
+            box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            text-align: center;
+            color: wheat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-card-c:hover {
+            transform: scale(1.2); 
+            z-index: 20;
+        }
+
+        .fourth-sec {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://i.pinimg.com/1200x/1b/76/4c/1b764ce98b54c7310e05baec8a48f296.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 27%;
+            color: wheat;
+            text-align: left;
+            position: relative;
+        }
+
+        .fourth-sec h1 {
+            position: absolute;
+            top: 250px;
+            left: 100px;
+            margin-bottom: 20px;
+        }
+
+        .fourth-sec ul {
+            position: absolute;
+            bottom: 260px;
+            left: 100px;
+            margin: 0;
+            padding-left: 30px;
+        }
+
+        section {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+
+            section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="back-btn">
+            <a href="act2.html" class="back-btn"> Home </a>
+    </div>
+
+    <section> 
+    <section class="first-sec"> 
+        <p> . </p>
+    </section>
+    <section class="second-sec"> 
+
+        <img src="https://i.pinimg.com/736x/b5/0d/6a/b50d6a76331db57abf3356dfb2d00648.jpg" alt="Profile Picture" class="profile-pic">
+
+        <div>
+            <h1> Julianne A. Bandolon </h1>
+            <p> Course: BS Information Technology </p>
+            <p> Year & Section: 2nd Year - IT251 </p>
+            <p> University: Asia Pacific College </p>
+            <br>
+            <p style="border-bottom: 3px solid #edcdcd;"> </p>
+            <br>
+            <h1> About Me </h1>    
+            <p> I am an Information Technology student at Asia Pacific College with a background in low-code application development, web programming, and graphic design. </p>
+        </div>
+    </section>
+ 
+    <section class="third-sec">
+        <h1 style="position: absolute; top: 10%; left: 47%; transform: translate(-50%, -50%);"> Skills </h1>
+        
+            <div class="profile-card-a">
+                <h3> Technical Skills </h3>
+                <br>
+                <ul>
+                    <li> Development & Low-Code Platforms: OutSystems Service Studio, Web Programming (HTML, CSS, JavaScript) </li>
+                    <li> Design & Tools: Graphic Design, UI/UX Layouts, Visual Studio Code, Git/GitHub </li>
+                    <li> Database Management: SQL </li>
+                </ul>
+            </div>
+
+            <div class="profile-card-b">
+                <h3> Soft Skills </h3>
+                <br>
+                    <ul>
+                        <li> Adaptability & Problem-Solving </li>
+                        <li> Effective Communication & Teamwork </li>
+                        <li> Time Management & Work Organization </li>
+                        <li> Integrity & Professional Ethics </li>
+                    </ul>  
+                </div>    
+
+        <h1 style="position: absolute; bottom: 40%; left: 47%; transform: translate(-50%, -50%);"> Education </h1>
+            
+            <div class="profile-card-c">
+                <ul>
+                    <li> College: Asia Pacific College | BSIT </li>
+                    <li> Senior High School: San Remigio National High School | HUMSS </li>
+                    <li> Junior High School: Rizal High School </li>
+                    <li> Elementary: Lyngrove Christian Academy </li>
+                </ul>
+            </div>    
+    </section>
+    
+    <section class="fourth-sec"> 
+        <h1> Interests & Hobbies </h1>
+        <ul>
+            <li> Graphic Design </li>
+            <li> Reading Fictitious Literature </li>
+            <li> Listening to Music </li>
+            <li> Stargazing </li>
+            <li> Fashion </li>
+            <li> Scrolling through Pinterest </li>
+        </ul>
+    </section>
+    </section>
+
+    </section>
+
+<script src="ani.js"> </script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curator — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-warning-subtle bg-opacity-25 text-dark" style="--bs-body-font-family: 'Cormorant Garamond', serif;">
+
+  <nav class="navbar navbar-expand-lg py-3 px-4">
+    <div class="container-fluid">
+      <a class="navbar-brand fs-2 fst-italic fw-normal text-dark" href="home.html">Curator</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav bg-dark rounded-pill px-4 py-1 me-auto mb-2 mb-lg-0 gap-2">
+          <li class="nav-item"><a class="nav-link text-white text-decoration-underline" href="curate.html">Curate</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="community.html">Community</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="partnerships.html">Partnerships</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="resources.html">Resources</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="skins.html">Skins</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="about.html">About</a></li>
+        </ul>
+
+        <form action="search.html" class="d-flex me-3">
+          <div class="input-group bg-dark rounded-pill px-3 py-1">
+            <input type="text" class="form-control bg-transparent border-0 text-white shadow-none" placeholder="Search">
+            <button class="btn text-white border-0" type="submit"><i class="bi bi-search"></i></button>
+          </div>
+        </form>
+
+        <div class="d-flex align-items-center gap-3">
+          <button class="btn btn-link text-dark fs-4 p-0 position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#remindersOffcanvas" aria-label="Open Reminders">
+            <i class="bi bi-clipboard2-check"></i>
+            <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"></span>
+          </button>
+          <a href="inbox.html" class="text-dark fs-4"><i class="bi bi-chat-dots-fill"></i></a>
+          <a href="account.html" class="text-dark fs-4"><i class="bi bi-person-circle"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid px-4 py-2">
+
+    <div class="alert alert-warning border-dark rounded-pill d-flex align-items-center justify-content-between py-2 px-4 mb-4 alert-dismissible fade show shadow-sm" role="alert">
+      <div>
+        <i class="bi bi-palette-fill me-2"></i>
+        <strong>Active Site Skin:</strong> Coal Beige — Want to customize your workspace theme?
+        <a href="skins.html" class="alert-link text-dark text-decoration-underline ms-1">Browse Skins</a>
+      </div>
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <div class="row g-4">
+      <!-- Left Column -->
+      <div class="col-lg-5">
+
+        <div class="mb-4">
+          <h4 class="fw-normal mb-3">Follow More Curators!</h4>
+          <div class="d-flex flex-wrap gap-3 text-center align-items-start">
+
+            <button type="button" class="btn btn-link text-decoration-none text-dark p-0" data-bs-toggle="modal" data-bs-target="#quickCreateModal">
+              <div class="bg-secondary-subtle border border-dark rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1" style="width: 64px; height: 64px;">
+                <i class="bi bi-plus-lg fs-4"></i>
+              </div>
+              <small class="d-block">Find</small>
+            </button>
+
+            <div>
+              <img src="https://i.pinimg.com/1200x/a7/e1/5a/a7e15a5f2f0974a7590fcc9bf85931b1.jpg" width="60" height= "60" class="rounded-circle border border-dark mb-1" alt="igopQ123">
+              <small class="d-block">igopQ123</small>
+            </div>
+            <div>
+              <img src="https://i.pinimg.com/736x/26/94/82/26948239074d39c6128cda4e514db44b.jpg" width="60" height= "60" class="rounded-circle border border-dark mb-1" alt="batumbakal">
+              <small class="d-block">batumbakal</small>
+            </div>
+            <div>
+              <img src="https://i.pinimg.com/736x/3d/6b/6d/3d6b6dfe7b3c23e5ec81bf432ed095a4.jpg" width="60" height= "60" class="rounded-circle border border-dark mb-1" alt="juanforall">
+              <small class="d-block">juan for all</small>
+            </div>
+
+            <div class="dropdown">
+              <button class="btn btn-link text-decoration-none text-dark p-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1" style="width: 64px; height: 64px;">
+                  <i class="bi bi-three-dots fs-4"></i>
+                </div>
+                <small class="d-block">More</small>
+              </button>
+              <ul class="dropdown-menu border-dark shadow">
+                <li><h6 class="dropdown-header">Suggested Curators</h6></li>
+                <li><a class="dropdown-item" href="community.html">@martinsmilkshakenor</a></li>
+                <li><a class="dropdown-item" href="community.html">@formzrcucumb3r</a></li>
+                <li><a class="dropdown-item" href="community.html">@missqnasya</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item fw-bold" href="community.html">Explore Community</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-dark">
+
+        <div class="mb-4">
+          <h4 class="fw-normal mb-3">Create Your Work</h4>
+          <div class="row row-cols-4 g-3 text-center">
+            <div class="col">
+              <button type="button" class="btn btn-link text-decoration-none text-dark p-0" data-bs-toggle="modal" data-bs-target="#quickCreateModal">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-plus-lg fs-4"></i>
+                </div>
+                <small>New</small>
+              </button>
+            </div>
+            <div class="col">
+              <a href="editor.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-folder2-open fs-4"></i>
+                </div>
+                <small>Portfolio</small>
+              </a>
+            </div>
+            <div class="col">
+              <a href="editor.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-file-earmark-person fs-4"></i>
+                </div>
+                <small>Resume</small>
+              </a>
+            </div>
+            <div class="col">
+              <a href="editor.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-pen fs-4"></i>
+                </div>
+                <small>Pen</small>
+              </a>
+            </div>
+            <div class="col">
+              <a href="editor.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-image fs-4"></i>
+                </div>
+                <small>Image</small>
+              </a>
+            </div>
+            <div class="col">
+              <a href="editor.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-camera-video fs-4"></i>
+                </div>
+                <small>Video</small>
+              </a>
+            </div>
+            <div class="col">
+              <a href="templates.html" class="text-decoration-none text-dark">
+                <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-1 p-3 shadow-sm">
+                  <i class="bi bi-three-dots fs-4"></i>
+                </div>
+                <small>More</small>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-dark">
+
+        <div>
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h4 class="fw-normal mb-0">See Others Work</h4>
+            <a href="curate.html" class="btn btn-sm btn-outline-dark rounded-pill">View Gallery</a>
+          </div>
+
+          <div id="othersWorkCarousel" class="carousel slide bg-dark p-3 rounded-4 border border-3 border-secondary shadow" data-bs-ride="carousel">
+            <div class="carousel-inner rounded-3">
+              <div class="carousel-item active">
+                <div class="row g-2">
+                  <div class="col-6">
+                    <img src="https://i.pinimg.com/1200x/ad/d8/4f/add84fffe6bcb052a8cce87b46419a3b.jpg" class="d-block w-100 rounded border border-light" alt="Art 1">
+                  </div>
+                  <div class="col-6">
+                    <img src="https://i.pinimg.com/1200x/ad/60/77/ad6077e705e47d41c3d5b7c941f3b422.jpg" class="d-block w-100 rounded border border-light" alt="Art 2">
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="row g-2">
+                  <div class="col-6">
+                    <img src="https://i.pinimg.com/736x/5a/ad/68/5aad68e3b637a7fc4706973d42f0be75.jpg" class="d-block w-100 rounded border border-light" alt="Art 3">
+                  </div>
+                  <div class="col-6">
+                    <img src="https://i.pinimg.com/736x/3b/c8/c5/3bc8c524dcdf57a5c4f0dfdbccfe95dd.jpg" class="d-block w-100 rounded border border-light" alt="Art 4">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#othersWorkCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#othersWorkCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card bg-dark text-white border-0 rounded-4 overflow-hidden shadow-lg h-100">
+          <div class="row g-0 h-100">
+            <div class="col-md-7">
+              <img src="https://i.pinimg.com/736x/55/8f/91/558f91c04fc6da07d1307b48008a604d.jpg" width="400" height="400" class="img-fluid h-100 object-fit-cover" alt="Featured Art">
+            </div>
+            <div class="col-md-5 d-flex flex-column justify-content-between p-4 bg-dark">
+              <div>
+                <h2 class="display-6 fw-normal mb-3">Creativity Through Art and Society</h2>
+                <p class="small text-light opacity-75">
+                  From captivating visuals to unforgettable ideas, creativity thrives where artistic disciplines intersect. Discover curated works, connect with fellow creators, and explore a world where music, design, and art inspire new perspectives and meaningful experiences.
+                </p>
+              </div>
+              <div class="border-top border-secondary pt-3 d-flex justify-content-between align-items-center">
+                <span class="badge bg-warning text-dark rounded-pill px-3 py-2">Featured Showcase</span>
+                <a href="curate.html" class="btn btn-sm btn-outline-light rounded-pill">Explore</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="quickCreateModal" tabindex="-1" aria-labelledby="quickCreateModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-warning-subtle border-dark border-2 rounded-4">
+        <div class="modal-header border-dark">
+          <h5 class="modal-title fw-bold" id="quickCreateModalLabel">Start a New Curator Project</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted">Choose a blank canvas or start with one of Curator's custom templates:</p>
+          <div class="d-grid gap-2">
+            <a href="editor.html" class="btn btn-dark rounded-pill text-start px-4"><i class="bi bi-folder2-open me-2"></i> Blank Portfolio Page</a>
+            <a href="editor.html" class="btn btn-outline-dark rounded-pill text-start px-4"><i class="bi bi-file-earmark-person me-2"></i> Creative Resume Layout</a>
+            <a href="templates.html" class="btn btn-outline-dark rounded-pill text-start px-4"><i class="bi bi-grid-1x2 me-2"></i> Browse All 12+ Templates</a>
+          </div>
+        </div>
+        <div class="modal-footer border-dark">
+          <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-end bg-warning-subtle text-dark border-start border-dark" tabindex="-1" id="remindersOffcanvas" aria-labelledby="remindersOffcanvasLabel">
+    <div class="offcanvas-header border-bottom border-dark">
+      <h5 class="offcanvas-title fw-bold" id="remindersOffcanvasLabel"><i class="bi bi-bell-fill me-2"></i>Reminders & Notifications</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="card border-dark mb-3">
+        <div class="card-body">
+          <span class="badge bg-warning text-dark mb-1">Due Sept 5, 2026</span>
+          <h6 class="card-title mb-1">Change the icon</h6>
+          <p class="card-text small text-muted">Change the icon on Page 4 on the WeSpend web-app.</p>
+        </div>
+      </div>
+      <div class="card border-dark mb-4">
+        <div class="card-body">
+          <span class="badge bg-secondary mb-1">Due Jan 10, 2027</span>
+          <h6 class="card-title mb-1">Create new Website</h6>
+          <p class="card-text small text-muted">Draft initial layout in Curator Editor.</p>
+        </div>
+      </div>
+      <div class="d-grid">
+        <a href="reminders.html" class="btn btn-dark rounded-pill">Open Full Reminder Manager</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
